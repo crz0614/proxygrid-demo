@@ -63,7 +63,7 @@ Next.js (App Router), React, TypeScript and Tailwind CSS v4.
 
 This repository is the public demo only. The full source code, including the marketing site, customer dashboard, reseller admin, brand config, provider adapter and commercial license, is sold separately.
 
-**[Buy on Gumroad — link coming soon]**
+**[Buy Full Source Code on Gumroad ($99 / $149)](https://ruozhu.gumroad.com/l/qznqoo)**
 
 - **Standard License**: one brand or project, full source code.
 - **Extended / Agency License**: unlimited client and reseller deployments.
